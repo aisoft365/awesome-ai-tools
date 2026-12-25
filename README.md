@@ -45,6 +45,7 @@ The tools below are powered by underlying LLMs. Instead of trusting a single lea
 - **[MiniMax](https://www.minimax.io/)** (`See website`) — MiniMax large model and AI application platform · [Details & alternatives](https://en.aisoft365.com/tools/minimax)
 - **[ChatGPT](https://chatgpt.com)** (`Freemium`) — OpenAI's flagship AI assistant · [Details & alternatives](https://en.aisoft365.com/tools/chatgpt)
 - **[Claude](https://claude.ai)** (`Freemium`) — Anthropic AI assistant with strengths in writing and coding · [Details & alternatives](https://en.aisoft365.com/tools/claude)
+- **[Seb AI](https://sebaioffical.lovable.app)** (`Freemium`) — Free AI chat, no sign-up; free models S1 Mini/S1/S1 Pro/S2/Coder/S3, premium S4/S4.1; API https://sebaioffical.lovable.app/api/sebaiapi; tools and reasoning supported; all models trained by Seb AI Inc.
 - **[Gemini](https://gemini.google.com)** (`Freemium`) — Google multimodal AI assistant · [Details & alternatives](https://en.aisoft365.com/tools/gemini)
 
 ### AI Coding & Development (24)
