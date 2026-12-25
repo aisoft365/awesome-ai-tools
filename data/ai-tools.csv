@@ -1,0 +1,145 @@
+name,category,pricing,url,aisoft365_url,aisoft365_en_url,tagline_zh,tagline_en
+通义千问,chat,freemium,https://www.qianwen.com,https://aisoft365.com/tools/qwen,https://en.aisoft365.com/tools/qwen,阿里通义大模型官方助手,Official assistant of Alibaba's Qwen large language model
+豆包,chat,freemium,https://www.doubao.com,https://aisoft365.com/tools/doubao,https://en.aisoft365.com/tools/doubao,字节跳动 AI 助手，聊天写作画图语音全能,"ByteDance AI assistant for chat, writing, image generation and voice"
+Kimi,chat,freemium,https://www.kimi.com,https://aisoft365.com/tools/kimi,https://en.aisoft365.com/tools/kimi,月之暗面 AI 助手，长文本与联网搜索,Moonshot AI assistant known for long-context reading and web search
+腾讯混元,chat,free,https://hunyuan.tencent.com,https://aisoft365.com/tools/hunyuan,https://aisoft365.com/tools/hunyuan,腾讯自研混元大模型官方入口,Official entry to Tencent's self-developed Hunyuan large model
+文心一言,chat,free,https://yiyan.baidu.com,https://aisoft365.com/tools/wenxin,https://aisoft365.com/tools/wenxin,百度文心大模型对话产品,Baidu's ERNIE large language model chat product
+DeepSeek,chat,free,https://chat.deepseek.com,https://aisoft365.com/tools/deepseek,https://en.aisoft365.com/tools/deepseek,深度求索大模型助手，推理与代码能力突出,"DeepSeek model assistant, strong in reasoning and coding"
+阿里云百炼,model,paid,https://bailian.console.aliyun.com,https://aisoft365.com/tools/bailian,https://aisoft365.com/tools/bailian,阿里云大模型服务与应用开发,Alibaba Cloud model services and LLM application development platform
+Vidu,video,freemium,https://www.vidu.cn,https://aisoft365.com/tools/vidu,https://en.aisoft365.com/tools/vidu,生数科技多模态视频大模型,Multimodal video generation model by ShengShu Technology
+讯飞星火,chat,free,https://xinghuo.xfyun.cn,https://aisoft365.com/tools/xinghuo,https://aisoft365.com/tools/xinghuo,科大讯飞大模型助手，语音与多模态见长,iFLYTEK large model assistant with strengths in speech and multimodal tasks
+腾讯元宝,chat,free,https://yuanbao.tencent.com,https://aisoft365.com/tools/yuanbao,https://aisoft365.com/tools/yuanbao,腾讯 AI 助手，混元 + DeepSeek 双模型,Tencent AI assistant powered by Hunyuan and DeepSeek models
+通义万相,image,freemium,https://tongyi.aliyun.com/wanxiang,https://aisoft365.com/tools/wanxiang,https://aisoft365.com/tools/wanxiang,阿里多模态图像与视频生成,Alibaba multimodal image and video generation model
+智谱清言,chat,freemium,https://chatglm.cn,https://aisoft365.com/tools/zhipu,https://aisoft365.com/tools/zhipu,智谱 GLM 大模型官方助手,Official assistant for Zhipu AI's GLM large language models
+即梦AI,image,freemium,https://jimeng.jianying.com,https://aisoft365.com/tools/jimeng,https://aisoft365.com/tools/jimeng,字节一站式 AI 图片与视频创作平台,ByteDance all-in-one AI image and video creation platform
+可灵AI,video,freemium,https://klingai.kuaishou.com,https://aisoft365.com/tools/kling,https://aisoft365.com/tools/kling,快手 AI 视频生成平台,Kuaishou's AI video generation platform
+360 智脑,chat,unspecified,https://ai.360.com/,https://aisoft365.com/tools/360,https://aisoft365.com/tools/360,360 推出的 AI 对话与搜索服务,AI chat and search service launched by 360
+豆包工作,office,freemium,https://www.doubao.com/work,https://aisoft365.com/tools/doubao-work,https://aisoft365.com/tools/doubao-work,字节跳动办公 Agent，支持文档、表格、PPT、网页与飞书协作,"ByteDance office agent for docs, spreadsheets, slides, web pages and Feishu collaboration"
+Qoder CN,coding,freemium,https://qoder.cn/,https://aisoft365.com/tools/lingma,https://aisoft365.com/tools/lingma,阿里 AI 编程平台（原通义灵码）,Alibaba AI coding platform (formerly Tongyi Lingma)
+秘塔AI搜索,search,free,https://metaso.cn,https://aisoft365.com/tools/metaso,https://aisoft365.com/tools/metaso,无广告的中文 AI 搜索引擎,Ad-free Chinese AI search engine
+腾讯元器,agent,free,https://yuanqi.tencent.com,https://aisoft365.com/tools/yuanqi,https://aisoft365.com/tools/yuanqi,腾讯智能体创作平台,Tencent AI agent creation platform
+海螺AI,video,freemium,https://hailuoai.com,https://aisoft365.com/tools/hailuo,https://aisoft365.com/tools/hailuo,MiniMax 视频与语音生成助手,MiniMax video and speech generation assistant
+PixVerse,video,freemium,https://pixverse.ai,https://aisoft365.com/tools/pixverse,https://en.aisoft365.com/tools/pixverse,AI 视频生成与特效模板,AI video generation with creative visual effects templates
+剪映,video,freemium,https://www.capcut.cn,https://aisoft365.com/tools/jianying,https://aisoft365.com/tools/jianying,抖音旗下全能视频剪辑工具,All-in-one video editing tool by ByteDance (CapCut China version)
+Rask AI,video,unspecified,https://zh.rask.ai/,https://aisoft365.com/tools/rask,https://aisoft365.com/tools/rask,AI 视频翻译、配音与本地化处理平台,"AI video translation, dubbing and localization platform"
+通义听悟,office,freemium,https://tingwu.aliyun.com,https://aisoft365.com/tools/tingwu,https://aisoft365.com/tools/tingwu,阿里 AI 音视频转写与会议助手,Alibaba AI audio/video transcription and meeting assistant
+WPS AI,office,freemium,https://ai.wps.cn,https://aisoft365.com/tools/wps-ai,https://aisoft365.com/tools/wps-ai,WPS 办公套件的 AI 能力,AI capabilities built into the WPS office suite
+MiniMax Agent,agent,unspecified,https://agent.minimax.cn/,https://aisoft365.com/tools/minimax-agent,https://aisoft365.com/tools/minimax-agent,MiniMax 推出的通用任务智能体,General-purpose task agent released by MiniMax
+WorkBuddy,agent,freemium,https://www.workbuddy.cn/,https://aisoft365.com/tools/workbuddy,https://aisoft365.com/tools/workbuddy,腾讯全场景 AI 办公工作台，可规划任务并交付文档与代码,Tencent all-scenario AI office workspace that plans tasks and delivers documents and code
+秘塔写作猫,writing,freemium,https://xiezuocat.com,https://aisoft365.com/tools/xiezuocat,https://aisoft365.com/tools/xiezuocat,AI 写作与智能校对工具,AI writing and smart proofreading tool
+天工AI,search,free,https://www.tiangong.cn,https://aisoft365.com/tools/tiangong,https://aisoft365.com/tools/tiangong,昆仑万维 AI 搜索与助手,Kunlun Tech AI search engine and assistant
+讯飞智文,office,freemium,https://zhiwen.xfyun.cn,https://aisoft365.com/tools/zhiwen,https://aisoft365.com/tools/zhiwen,讯飞 AI 一键生成 PPT 与文档,iFLYTEK AI tool for generating slide decks and documents
+文心一格,image,freemium,https://yige.baidu.com,https://aisoft365.com/tools/yige,https://aisoft365.com/tools/yige,百度 AI 艺术与创意辅助平台,Baidu AI art and creative design platform
+CodeBuddy,coding,freemium,https://www.codebuddy.ai,https://aisoft365.com/tools/codebuddy,https://aisoft365.com/tools/codebuddy,腾讯 AI 编程助手与 IDE,Tencent AI coding assistant and IDE
+AutoGLM 沉思,agent,unspecified,https://autoglm.zhipuai.cn/,https://aisoft365.com/tools/autoglm,https://aisoft365.com/tools/autoglm,智谱推出的深度研究与任务执行智能体,Deep research and task-execution agent by Zhipu AI
+夸克,search,free,https://www.quark.cn,https://aisoft365.com/tools/quark,https://aisoft365.com/tools/quark,阿里 AI 搜索与全能浏览器,Alibaba AI search and all-in-one browser
+CodeGeeX,coding,unspecified,https://codegeex.cn/,https://aisoft365.com/tools/codegeex,https://en.aisoft365.com/tools/codegeex,AI 代码生成、补全与编程助手,"AI code generation, completion and programming assistant"
+Mureka,audio,unspecified,https://www.mureka.cn/,https://aisoft365.com/tools/mureka-ai,https://aisoft365.com/tools/mureka-ai,昆仑万维推出的 AI 音乐创作平台,AI music creation platform by Kunlun Tech
+Manus,agent,unspecified,https://manus.im/app,https://aisoft365.com/tools/manus,https://en.aisoft365.com/tools/manus,面向通用任务执行的 AI 智能体,AI agent designed for general-purpose task execution
+AiPPT,office,freemium,https://www.aippt.cn,https://aisoft365.com/tools/aippt,https://aisoft365.com/tools/aippt,AI 一键生成 PPT,AI tool for one-click presentation generation
+文心快码,coding,freemium,https://comate.baidu.com,https://aisoft365.com/tools/comate,https://aisoft365.com/tools/comate,百度 AI 编程助手,Baidu AI coding assistant
+MiniMax,chat,unspecified,https://www.minimax.io/,https://aisoft365.com/tools/minimax,https://en.aisoft365.com/tools/minimax,MiniMax 的大模型与 AI 应用平台,MiniMax large model and AI application platform
+笔灵AI写作,writing,freemium,https://ibiling.cn,https://aisoft365.com/tools/ibiling,https://aisoft365.com/tools/ibiling,中文长文与论文写作助手,Chinese long-form and academic paper writing assistant
+腾讯ima,office,free,https://ima.qq.com,https://aisoft365.com/tools/ima,https://aisoft365.com/tools/ima,腾讯 AI 知识库与智能工作台,Tencent AI knowledge base and smart workspace
+度加创作工具,writing,free,https://aigc.baidu.com,https://aisoft365.com/tools/dujia,https://aisoft365.com/tools/dujia,百度 AI 图文与视频创作助手,Baidu AI image-text and video creation assistant
+纳米AI搜索,search,free,https://www.n.cn,https://aisoft365.com/tools/nano,https://aisoft365.com/tools/nano,360 多模型 AI 搜索与助手,360 multi-model AI search and assistant
+讯飞听见,audio,freemium,https://www.iflyrec.com,https://aisoft365.com/tools/iflyrec,https://aisoft365.com/tools/iflyrec,讯飞语音转文字与会议记录,iFLYTEK speech-to-text transcription and meeting notes
+Dify,agent,open,https://dify.ai,https://aisoft365.com/tools/dify,https://en.aisoft365.com/tools/dify,开源 LLM 应用开发平台,Open-source platform for developing LLM applications
+有道翻译,learn,freemium,https://fanyi.youdao.com,https://aisoft365.com/tools/youdao,https://aisoft365.com/tools/youdao,网易 AI 翻译与学习工具,NetEase AI translation and language learning tools
+Magic Studio,image,unspecified,https://magicstudio.com/zh,https://aisoft365.com/tools/magicstudio,https://aisoft365.com/tools/magicstudio,AI 图片清理、背景与视觉编辑工具集,"AI image cleanup, background removal and visual editing toolkit"
+办公小浣熊,office,freemium,https://xiaohuanxiong.com,https://aisoft365.com/tools/xiaohuanxiong,https://aisoft365.com/tools/xiaohuanxiong,商汤 AI 数据分析与办公助手,SenseTime AI data analysis and office assistant
+稿定设计,design,freemium,https://www.gaoding.com,https://aisoft365.com/tools/gaoding,https://aisoft365.com/tools/gaoding,电商与新媒体设计工具,Design tool for e-commerce and new media graphics
+LALAL.AI,audio,unspecified,https://www.lalal.ai/,https://aisoft365.com/tools/lala-ai,https://aisoft365.com/tools/lala-ai,人声、伴奏与乐器音轨分离工具,"Vocal, accompaniment and instrument stem separation tool"
+Microsoft Designer,design,unspecified,https://designer.microsoft.com/,https://aisoft365.com/tools/microsoft-designer,https://en.aisoft365.com/tools/microsoft-designer,微软的 AI 平面设计与图像创作工具,Microsoft AI graphic design and image creation tool
+Bgsub,image,unspecified,https://zh.bgsub.com/webapp/,https://aisoft365.com/tools/bgsub,https://aisoft365.com/tools/bgsub,在浏览器本地处理图片背景的 AI 工具,AI background removal processed locally in the browser
+佐糖,image,freemium,https://picwish.cn,https://aisoft365.com/tools/picwish,https://aisoft365.com/tools/picwish,AI 抠图与图片处理工具箱,AI background remover and photo editing toolbox
+Notion AI,office,unspecified,https://www.notion.com/product/ai,https://aisoft365.com/tools/notion-ai,https://en.aisoft365.com/tools/notion-ai,集成在 Notion 工作区中的写作与知识助手,Writing and knowledge assistant built into the Notion workspace
+Audo Studio,audio,unspecified,https://audo.ai/,https://aisoft365.com/tools/audo-studio,https://aisoft365.com/tools/audo-studio,AI 音频降噪与语音清理工具,AI audio noise reduction and voice cleanup tool
+堆友,image,free,https://d.design,https://aisoft365.com/tools/duyou,https://aisoft365.com/tools/duyou,阿里设计师 AI 创作与素材平台,Alibaba designer AI creation and asset platform
+Higgsfield,video,unspecified,https://higgsfield.ai/,https://aisoft365.com/tools/higgsfield,https://en.aisoft365.com/tools/higgsfield,面向镜头运动与视觉效果的 AI 视频平台,AI video platform focused on camera motion and cinematic effects
+Canva Magic Design,design,unspecified,https://www.canva.com/magic-design,https://aisoft365.com/tools/magic-design,https://aisoft365.com/tools/magic-design,Canva 的 AI 模板与设计方案生成工具,Canva AI template and design layout generator
+Canva可画,design,freemium,https://www.canva.cn,https://aisoft365.com/tools/canva,https://en.aisoft365.com/tools/canva,在线设计与 AI 生图,Online design platform with AI image generation
+LiblibAI,image,freemium,https://www.liblib.art,https://aisoft365.com/tools/liblib,https://aisoft365.com/tools/liblib,国内 AI 绘画模型与工作流社区,Chinese AI image model and workflow community
+TRAE,coding,freemium,https://www.trae.ai,https://aisoft365.com/tools/trae,https://en.aisoft365.com/tools/trae,字节 AI 原生 IDE,ByteDance AI-native IDE
+DeepL,learn,freemium,https://www.deepl.com,https://aisoft365.com/tools/deepl,https://en.aisoft365.com/tools/deepl,准确自然的 AI 翻译工具,Accurate and natural-sounding AI translation tool
+Mubert,audio,unspecified,https://mubert.com/,https://aisoft365.com/tools/mubert,https://en.aisoft365.com/tools/mubert,面向视频与应用的 AI 音乐生成平台,AI music generation platform for videos and apps
+QuillBot,writing,freemium,https://quillbot.com,https://aisoft365.com/tools/quillbot,https://en.aisoft365.com/tools/quillbot,英文改写润色与语法检查,"English paraphrasing, polishing and grammar checking"
+C 知道,coding,unspecified,https://ai.csdn.net/chat/,https://aisoft365.com/tools/c,https://aisoft365.com/tools/c,CSDN 面向开发者的 AI 技术搜索助手,CSDN AI technical search assistant for developers
+Fliki,video,unspecified,https://fliki.ai/,https://aisoft365.com/tools/fliki,https://en.aisoft365.com/tools/fliki,将脚本转换为配音视频的 AI 创作工具,AI creation tool that turns scripts into voiceover videos
+DeepL Write,writing,unspecified,https://www.deepl.com/write,https://aisoft365.com/tools/deep-l-write,https://aisoft365.com/tools/deep-l-write,DeepL 的英文与德文写作润色工具,DeepL writing and polishing tool for English and German
+NaturalReaders,audio,unspecified,https://www.naturalreaders.com/,https://aisoft365.com/tools/naturalreader,https://en.aisoft365.com/tools/naturalreader,文字转语音与文档朗读工具,Text-to-speech and document reading tool
+RestorePhotos.io,image,unspecified,https://www.restorephotos.io/,https://aisoft365.com/tools/restorephoto,https://aisoft365.com/tools/restorephoto,AI 老照片修复与人脸画质增强工具,AI old photo restoration and face enhancement tool
+Hama,image,unspecified,https://www.hama.app/zh,https://aisoft365.com/tools/hama,https://aisoft365.com/tools/hama,在线擦除图片中不需要的物体与区域,Online tool to erase unwanted objects and areas from photos
+GitHub Copilot,coding,freemium,https://github.com/features/copilot,https://aisoft365.com/tools/copilot,https://en.aisoft365.com/tools/copilot,GitHub 官方 AI 编程助手,GitHub's official AI pair-programming assistant
+OpenAI Codex,coding,unspecified,https://openai.com/codex/,https://aisoft365.com/tools/codex,https://en.aisoft365.com/tools/codex,OpenAI 面向软件开发的编程智能体,OpenAI coding agent for software development
+Appicons AI,design,unspecified,https://appicons.ai/,https://aisoft365.com/tools/appicons-ai,https://aisoft365.com/tools/appicons-ai,AI 应用图标生成工具,AI app icon generator
+Copyleaks,writing,unspecified,https://copyleaks.com/,https://aisoft365.com/tools/copyleaks,https://aisoft365.com/tools/copyleaks,AI 内容检测与文本原创性分析平台,AI content detection and text originality analysis platform
+Runway,video,freemium,https://runwayml.com,https://aisoft365.com/tools/runway,https://en.aisoft365.com/tools/runway,专业 AI 视频创作与编辑工具,Professional AI video creation and editing suite
+Nero AI,image,unspecified,https://ai.nero.com/,https://aisoft365.com/tools/nero-ai,https://aisoft365.com/tools/nero-ai,AI 图片放大、修复与画质增强工具,"AI image upscaling, restoration and quality enhancement tool"
+ElevenLabs,audio,freemium,https://elevenlabs.io,https://aisoft365.com/tools/elevenlabs,https://aisoft365.com/tools/elevenlabs,AI 配音与语音克隆,AI voiceover and voice cloning platform
+IBM Watson Text to Speech,audio,unspecified,https://www.ibm.com/cloud/watson-text-to-speech,https://aisoft365.com/tools/ibm-watson,https://aisoft365.com/tools/ibm-watson,IBM 的文字转语音云服务,IBM cloud text-to-speech service
+Palette,image,unspecified,https://palette.fm/,https://aisoft365.com/tools/palette,https://aisoft365.com/tools/palette,为黑白照片自动上色的 AI 工具,AI tool for automatic colorization of black-and-white photos
+ChatGPT,chat,freemium,https://chatgpt.com,https://aisoft365.com/tools/chatgpt,https://en.aisoft365.com/tools/chatgpt,OpenAI 旗舰 AI 助手,OpenAI's flagship AI assistant
+Clipchamp,video,unspecified,https://clipchamp.com/zh-hans/,https://aisoft365.com/tools/clipchamp,https://aisoft365.com/tools/clipchamp,微软的在线视频编辑与 AI 辅助创作工具,Microsoft online video editor with AI-assisted creation features
+Claude,chat,freemium,https://claude.ai,https://aisoft365.com/tools/claude,https://en.aisoft365.com/tools/claude,Anthropic 出品的 AI 助手，写作与编程强项,Anthropic AI assistant with strengths in writing and coding
+百度飞桨 AI Studio,coding,unspecified,https://aistudio.baidu.com/,https://aisoft365.com/tools/ai-studio,https://aisoft365.com/tools/ai-studio,飞桨 AI 学习、开发与算力实训社区,"PaddlePaddle learning, development and compute community"
+Adobe Firefly,image,unspecified,https://firefly.adobe.com/,https://aisoft365.com/tools/adobe-firefly,https://en.aisoft365.com/tools/adobe-firefly,Adobe 的生成式图像与创意工具集,Adobe generative image and creative design tools
+Looka,design,unspecified,https://looka.com/,https://aisoft365.com/tools/looka,https://aisoft365.com/tools/looka,AI 标志与品牌视觉设计工具,AI logo and brand identity design tool
+ProWritingAid,writing,unspecified,https://prowritingaid.com/,https://aisoft365.com/tools/prowritingaid,https://aisoft365.com/tools/prowritingaid,英文语法检查、写作分析与润色工具,"English grammar checking, writing analysis and style suggestions"
+StudyCorgi ChatGPT Detector,writing,unspecified,https://studycorgi.com/free-writing-tools/chat-gpt-detector,https://aisoft365.com/tools/studycorgi-chatgpt-detector,https://aisoft365.com/tools/studycorgi-chatgpt-detector,面向学生写作场景的 AI 文本检测工具,AI text detector designed for student writing scenarios
+Jasper,writing,unspecified,https://www.jasper.ai/,https://aisoft365.com/tools/jasper-ai,https://aisoft365.com/tools/jasper-ai,面向企业营销团队的 AI 内容平台,AI content platform for enterprise marketing teams
+Otter.ai,audio,unspecified,https://otter.ai/,https://aisoft365.com/tools/otter-ai,https://en.aisoft365.com/tools/otter-ai,AI 会议录音、转写与笔记助手,"AI meeting recording, transcription and notes assistant"
+Gemini,chat,freemium,https://gemini.google.com,https://aisoft365.com/tools/gemini,https://en.aisoft365.com/tools/gemini,Google 多模态 AI 助手,Google multimodal AI assistant
+Cursor,coding,freemium,https://cursor.com,https://aisoft365.com/tools/cursor,https://en.aisoft365.com/tools/cursor,AI 原生代码编辑器,AI-native code editor
+Claude Code,coding,paid,https://claude.com/product/claude-code,https://aisoft365.com/tools/claude-code,https://en.aisoft365.com/tools/claude-code,Anthropic 命令行编程智能体,Anthropic command-line coding agent
+Stable Audio,audio,unspecified,https://stableaudio.com/,https://aisoft365.com/tools/stable-audio,https://en.aisoft365.com/tools/stable-audio,Stability AI 的音乐与声音生成工具,Stability AI music and sound effects generation tool
+Perplexity,search,freemium,https://www.perplexity.ai,https://aisoft365.com/tools/perplexity,https://aisoft365.com/tools/perplexity,海外 AI 问答搜索引擎,AI-powered answer and web search engine
+NotebookLM,learn,free,https://notebooklm.google.com,https://aisoft365.com/tools/notebooklm,https://en.aisoft365.com/tools/notebooklm,Google AI 笔记与资料学习助手,Google AI note-taking and source-grounded study assistant
+Grammarly,writing,unspecified,https://www.grammarly.com/,https://aisoft365.com/tools/grammarly,https://en.aisoft365.com/tools/grammarly,英文写作、语法检查与表达优化助手,"English writing, grammar checking and tone improvement assistant"
+美图设计室,design,freemium,https://www.x-design.com,https://aisoft365.com/tools/meitu,https://en.aisoft365.com/tools/meitu,美图 AI 电商设计工具,Meitu AI e-commerce design tool
+魔搭社区 ModelScope,model,unspecified,https://modelscope.cn/,https://aisoft365.com/tools/modelscope,https://aisoft365.com/tools/modelscope,模型、数据集与 AI 应用开源社区,"Open community for models, datasets and AI applications"
+Suno,audio,freemium,https://suno.com,https://aisoft365.com/tools/suno,https://aisoft365.com/tools/suno,AI 一键生成完整歌曲,AI tool for generating complete songs in one click
+MarsX,coding,unspecified,https://marsx.dev/,https://aisoft365.com/tools/marsx,https://aisoft365.com/tools/marsx,结合代码与无代码的 AI 应用开发平台,AI app development platform combining code and no-code
+Replicate,coding,unspecified,https://replicate.com/,https://aisoft365.com/tools/replicate,https://en.aisoft365.com/tools/replicate,通过云端 API 运行与部署机器学习模型,Run and deploy machine learning models via cloud APIs
+Booltool,image,unspecified,https://booltool.boolv.tech/home,https://aisoft365.com/tools/booltool,https://aisoft365.com/tools/booltool,浏览器中的 AI 图片处理工具箱,Browser-based AI image editing toolbox
+OpenRouter,model,unspecified,https://openrouter.ai/,https://aisoft365.com/tools/openrouter,https://en.aisoft365.com/tools/openrouter,通过统一接口调用多种大语言模型,Unified API gateway for accessing many large language models
+Originality.AI,writing,unspecified,https://originality.ai/,https://aisoft365.com/tools/originality-ai,https://aisoft365.com/tools/originality-ai,AI 内容检测与文本原创性检查工具,AI content detection and text originality checker
+HeyGen,video,freemium,https://www.heygen.com,https://aisoft365.com/tools/heygen,https://en.aisoft365.com/tools/heygen,AI 数字人视频生成平台,AI avatar and digital human video generation platform
+Midjourney,image,paid,https://www.midjourney.com,https://aisoft365.com/tools/midjourney,https://en.aisoft365.com/tools/midjourney,老牌高质量 AI 绘画工具,Established high-quality AI image generation service
+Copy.ai,writing,unspecified,https://www.copy.ai/,https://aisoft365.com/tools/copy-ai,https://en.aisoft365.com/tools/copy-ai,面向营销与业务流程的 AI 内容平台,AI content platform for marketing and business workflows
+Qoder,coding,freemium,https://qoder.com/,https://aisoft365.com/tools/qoder,https://en.aisoft365.com/tools/qoder,阿里出品的 Agentic 编程平台，支持 IDE、CLI 与云端智能体,"Agentic coding platform by Alibaba supporting IDE, CLI and cloud agents"
+Illostration AI,image,unspecified,https://www.illostration.com/,https://aisoft365.com/tools/illostration,https://aisoft365.com/tools/illostration,AI 插画生成工具,AI illustration generator
+Writer AI Content Detector,writing,unspecified,https://writer.com/ai-content-detector,https://aisoft365.com/tools/ai-content-detector,https://aisoft365.com/tools/ai-content-detector,Writer 提供的 AI 内容检测工具,AI content detection tool provided by Writer
+AMiner 学术搜索,search,unspecified,https://www.aminer.cn/,https://aisoft365.com/tools/aminer,https://aisoft365.com/tools/aminer,学术论文、学者与科研知识检索平台,"Academic paper, researcher and scientific knowledge search platform"
+Genmo,video,unspecified,https://www.genmo.ai/,https://aisoft365.com/tools/genmo,https://aisoft365.com/tools/genmo,AI 视频生成与视觉模型平台,AI video generation and visual model platform
+AskCodi,coding,unspecified,https://www.askcodi.com/,https://aisoft365.com/tools/askcodi,https://aisoft365.com/tools/askcodi,面向开发者的 AI 编程与代码辅助工具,AI programming and code assistance toolkit for developers
+Gamma,office,freemium,https://gamma.app,https://aisoft365.com/tools/gamma,https://en.aisoft365.com/tools/gamma,AI 生成演示文稿与网页,AI tool for generating presentations and web pages
+AutoDL,model,unspecified,https://www.autodl.com/,https://aisoft365.com/tools/autodl,https://aisoft365.com/tools/autodl,GPU 云算力租用与算法训练平台,GPU cloud compute rental and model training platform
+Eazo,agent,unspecified,https://eazo.ai/,https://aisoft365.com/tools/fellou,https://aisoft365.com/tools/fellou,AI 应用创建与个人任务智能体,AI application builder and personal task agent
+AiShort,prompt,unspecified,https://www.aishort.top/,https://aisoft365.com/tools/chatgpt-shortcut,https://aisoft365.com/tools/chatgpt-shortcut,中文 AI 提示词查询与使用示例库,Chinese AI prompt library with examples and shortcuts
+GPTZero,writing,unspecified,https://gptzero.me/,https://aisoft365.com/tools/gptzero,https://aisoft365.com/tools/gptzero,AI 生成文本检测与写作分析工具,AI-generated text detection and writing analysis tool
+Replit Ghostwriter,coding,unspecified,https://replit.com/site/ghostwriter,https://aisoft365.com/tools/ghostwriter,https://en.aisoft365.com/tools/ghostwriter,Replit 中的 AI 编程助手,AI coding assistant built into Replit
+AISEO Content Detector,writing,unspecified,https://aiseo.ai/tools/ai-content-detector.html,https://aisoft365.com/tools/aiseo-ai-content-detector,https://aisoft365.com/tools/aiseo-ai-content-detector,AISEO 提供的 AI 文本检测工具,AI text detection tool provided by AISEO
+AIPRM,prompt,unspecified,https://www.aiprm.com/,https://aisoft365.com/tools/aiprm,https://aisoft365.com/tools/aiprm,面向内容、营销与办公场景的提示词扩展,"Prompt extension for content, marketing and office workflows"
+OiiOii,video,unspecified,https://www.oiioii.ai/home,https://aisoft365.com/tools/oiioii,https://aisoft365.com/tools/oiioii,面向视频内容创作者的 AI 智能体,AI agent designed for video content creators
+AGI-Eval,coding,unspecified,https://agi-eval.cn/mvp/home,https://aisoft365.com/tools/agi-eval,https://aisoft365.com/tools/agi-eval,大模型能力评测与基准测试社区,Community for large model capability evaluation and benchmarks
+FlagEval 天秤,coding,unspecified,https://flageval.baai.ac.cn/,https://aisoft365.com/tools/flageval,https://aisoft365.com/tools/flageval,智源研究院的大模型评测体系与平台,Large model evaluation framework and platform by BAAI
+Coursera,learn,unspecified,https://www.coursera.org/collections/best-machine-learning-ai,https://aisoft365.com/tools/coursera,https://en.aisoft365.com/tools/coursera,机器学习与人工智能在线课程合集,Online course collection on machine learning and AI
+AIHOT,learn,unspecified,https://aihot.news/,https://aisoft365.com/tools/aihot,https://aisoft365.com/tools/aihot,中文 AI 热点聚合与选题辅助网站,Chinese AI news aggregator and topic discovery website
+Udacity AI,learn,unspecified,https://www.udacity.com/school/school-of-ai,https://aisoft365.com/tools/udacity-ai,https://aisoft365.com/tools/udacity-ai,Udacity 的人工智能课程与学习路径,Udacity artificial intelligence courses and learning paths
+Google Colab,coding,unspecified,https://colab.research.google.com/,https://aisoft365.com/tools/google-colab,https://en.aisoft365.com/tools/google-colab,云端 Jupyter 笔记本与机器学习开发环境,Cloud Jupyter notebooks and machine learning development environment
+LangChain,coding,open,https://docs.langchain.com/docs,https://aisoft365.com/tools/langchain,https://en.aisoft365.com/tools/langchain,用于构建大模型应用的开源开发框架,Open-source development framework for building LLM applications
+Kaggle,coding,unspecified,https://www.kaggle.com/,https://aisoft365.com/tools/kaggle,https://en.aisoft365.com/tools/kaggle,数据科学竞赛、数据集与云端笔记本社区,"Data science competitions, datasets and cloud notebook community"
+fast.ai,coding,open,https://www.fast.ai/,https://aisoft365.com/tools/fast-ai,https://en.aisoft365.com/tools/fast-ai,深度学习课程与开源软件项目,Deep learning courses and open-source software project
+DeepLearning.AI,learn,unspecified,https://www.deeplearning.ai/,https://aisoft365.com/tools/deeplearning-ai,https://en.aisoft365.com/tools/deeplearning-ai,人工智能与机器学习在线课程平台,Online education platform for AI and machine learning
+PromptBase,prompt,unspecified,https://promptbase.com/,https://aisoft365.com/tools/promptbase,https://en.aisoft365.com/tools/promptbase,生成式 AI 提示词交易与示例平台,Marketplace and example library for generative AI prompts
+Awesome ChatGPT Prompts,prompt,open,https://prompts.chat/,https://aisoft365.com/tools/awesome-chatgpt-prompts,https://aisoft365.com/tools/awesome-chatgpt-prompts,开源 AI 提示词模板集合,Open-source collection of AI prompt templates
+Machine Learning for Beginners,learn,open,https://microsoft.github.io/ML-For-Beginners,https://aisoft365.com/tools/ml-for-beginners,https://aisoft365.com/tools/ml-for-beginners,微软开源的机器学习入门课程,Open-source machine learning beginner curriculum by Microsoft
+Google 翻译,learn,unspecified,https://translate.google.com/,https://aisoft365.com/tools/google,https://aisoft365.com/tools/google,支持文本、图片、文档和网页翻译,"Translation tool supporting text, images, documents and web pages"
+ClawHub,agent,unspecified,https://clawhub.ai/,https://aisoft365.com/tools/clawhub,https://en.aisoft365.com/tools/clawhub,OpenClaw 技能与插件的公共注册中心,Public registry for OpenClaw skills and plugins
+PyTorch,coding,open,https://pytorch.org/,https://aisoft365.com/tools/pytorch,https://aisoft365.com/tools/pytorch,开源机器学习与深度学习框架,Open-source machine learning and deep learning framework
+Poly,design,unspecified,https://poly.app/browse/textures,https://aisoft365.com/tools/poly,https://aisoft365.com/tools/poly,AI 纹理生成与 3D 材质素材库,AI texture generation and 3D material asset library
+PublicPrompts,prompt,unspecified,https://publicprompts.art/,https://aisoft365.com/tools/publicprompts,https://en.aisoft365.com/tools/publicprompts,公开 AI 提示词与模型资源集合,Collection of free public AI prompts and model resources
+Elements of AI,learn,unspecified,https://www.elementsofai.com/,https://aisoft365.com/tools/elements-of-ai,https://aisoft365.com/tools/elements-of-ai,面向非技术读者的人工智能入门课程,Introductory AI course designed for non-technical readers
+Apache MXNet,coding,open,https://mxnet.apache.org/,https://aisoft365.com/tools/apache-mxnet,https://aisoft365.com/tools/apache-mxnet,开源深度学习框架,Open-source deep learning framework
+PromptFolder Midjourney Helper,prompt,unspecified,https://promptfolder.com/midjourney-prompt-helper/,https://aisoft365.com/tools/mj-prompt-tool,https://aisoft365.com/tools/mj-prompt-tool,Midjourney 提示词组合与参数辅助工具,Midjourney prompt builder and parameter helper
