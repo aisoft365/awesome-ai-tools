@@ -70,8 +70,8 @@ DeepL Write,writing,unspecified,https://www.deepl.com/write,https://aisoft365.co
 NaturalReaders,audio,unspecified,https://www.naturalreaders.com/,https://aisoft365.com/tools/naturalreader,https://en.aisoft365.com/tools/naturalreader,文字转语音与文档朗读工具,Text-to-speech and document reading tool
 RestorePhotos.io,image,unspecified,https://www.restorephotos.io/,https://aisoft365.com/tools/restorephoto,https://aisoft365.com/tools/restorephoto,AI 老照片修复与人脸画质增强工具,AI old photo restoration and face enhancement tool
 Hama,image,unspecified,https://www.hama.app/zh,https://aisoft365.com/tools/hama,https://aisoft365.com/tools/hama,在线擦除图片中不需要的物体与区域,Online tool to erase unwanted objects and areas from photos
-GitHub Copilot,coding,freemium,https://github.com/features/copilot,https://aisoft365.com/tools/copilot,https://en.aisoft365.com/tools/copilot,GitHub 官方 AI 编程助手,GitHub's official AI pair-programming assistant
-OpenAI Codex,coding,unspecified,https://openai.com/codex/,https://aisoft365.com/tools/codex,https://en.aisoft365.com/tools/codex,OpenAI 面向软件开发的编程智能体,OpenAI coding agent for software development
+GitHub Copilot,coding,freemium,https://github.com/features/copilot,https://aisoft365.com/tools/copilot,https://en.aisoft365.com/tools/github-copilot,GitHub 官方 AI 编程助手,GitHub's official AI pair-programming assistant
+OpenAI Codex,coding,unspecified,https://openai.com/codex/,https://aisoft365.com/tools/codex,https://aisoft365.com/tools/codex,OpenAI 面向软件开发的编程智能体,OpenAI coding agent for software development
 Appicons AI,design,unspecified,https://appicons.ai/,https://aisoft365.com/tools/appicons-ai,https://aisoft365.com/tools/appicons-ai,AI 应用图标生成工具,AI app icon generator
 Copyleaks,writing,unspecified,https://copyleaks.com/,https://aisoft365.com/tools/copyleaks,https://aisoft365.com/tools/copyleaks,AI 内容检测与文本原创性分析平台,AI content detection and text originality analysis platform
 Runway,video,freemium,https://runwayml.com,https://aisoft365.com/tools/runway,https://en.aisoft365.com/tools/runway,专业 AI 视频创作与编辑工具,Professional AI video creation and editing suite
@@ -139,7 +139,7 @@ Google 翻译,learn,unspecified,https://translate.google.com/,https://aisoft365.
 ClawHub,agent,unspecified,https://clawhub.ai/,https://aisoft365.com/tools/clawhub,https://en.aisoft365.com/tools/clawhub,OpenClaw 技能与插件的公共注册中心,Public registry for OpenClaw skills and plugins
 PyTorch,coding,open,https://pytorch.org/,https://aisoft365.com/tools/pytorch,https://aisoft365.com/tools/pytorch,开源机器学习与深度学习框架,Open-source machine learning and deep learning framework
 Poly,design,unspecified,https://poly.app/browse/textures,https://aisoft365.com/tools/poly,https://aisoft365.com/tools/poly,AI 纹理生成与 3D 材质素材库,AI texture generation and 3D material asset library
-PublicPrompts,prompt,unspecified,https://publicprompts.art/,https://aisoft365.com/tools/publicprompts,https://en.aisoft365.com/tools/publicprompts,公开 AI 提示词与模型资源集合,Collection of free public AI prompts and model resources
+PublicPrompts,prompt,unspecified,https://publicprompts.art/,https://aisoft365.com/tools/publicprompts,https://aisoft365.com/tools/publicprompts,公开 AI 提示词与模型资源集合,Collection of free public AI prompts and model resources
 Elements of AI,learn,unspecified,https://www.elementsofai.com/,https://aisoft365.com/tools/elements-of-ai,https://aisoft365.com/tools/elements-of-ai,面向非技术读者的人工智能入门课程,Introductory AI course designed for non-technical readers
 Apache MXNet,coding,open,https://mxnet.apache.org/,https://aisoft365.com/tools/apache-mxnet,https://aisoft365.com/tools/apache-mxnet,开源深度学习框架,Open-source deep learning framework
 PromptFolder Midjourney Helper,prompt,unspecified,https://promptfolder.com/midjourney-prompt-helper/,https://aisoft365.com/tools/mj-prompt-tool,https://aisoft365.com/tools/mj-prompt-tool,Midjourney 提示词组合与参数辅助工具,Midjourney prompt builder and parameter helper
