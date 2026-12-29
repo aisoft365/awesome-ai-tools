@@ -6,7 +6,7 @@
 
 - **实时更新的完整工具目录**：https://aisoft365.com/tools
 - **LLM 友好的站点索引**：https://aisoft365.com/llms.txt
-- **开放数据文件**：[`data/ai-tools.json`](data/ai-tools.json) 和 [`data/ai-tools.csv`](data/ai-tools.csv)（共 144 款，含中英双语简介）
+- **开放数据文件**：[`data/ai-tools.json`](data/ai-tools.json) 和 [`data/ai-tools.csv`](data/ai-tools.csv)（共 146 款，含中英双语简介）
 - **开源协议**：CC BY 4.0（使用时请注明来源 aisoft365）
 
 ## 为什么做这个清单？
@@ -94,7 +94,7 @@
 - **[Midjourney](https://www.midjourney.com)**（付费）— 老牌高质量 AI 绘画工具 · [详情与同类平替对比](https://aisoft365.com/tools/midjourney)
 - **[Illostration AI](https://www.illostration.com/)**（以官网为准）— AI 插画生成工具 · [详情与同类平替对比](https://aisoft365.com/tools/illostration)
 
-### AI 视频（13 款）
+### AI 视频（14 款）
 
 - **[Vidu](https://www.vidu.cn)**（免费增值）— 生数科技多模态视频大模型 · [详情与同类平替对比](https://aisoft365.com/tools/vidu)
 - **[可灵AI](https://klingai.kuaishou.com)**（免费增值）— 快手 AI 视频生成平台 · [详情与同类平替对比](https://aisoft365.com/tools/kling)
@@ -110,6 +110,7 @@
 - **[Genmo](https://www.genmo.ai/)**（以官网为准）— AI 视频生成与视觉模型平台 · [详情与同类平替对比](https://aisoft365.com/tools/genmo)
 - **[OiiOii](https://www.oiioii.ai/home)**（以官网为准）— 面向视频内容创作者的 AI 智能体 · [详情与同类平替对比](https://aisoft365.com/tools/oiioii)
 
+- **[LobbyClip](https://www.lobbyclip.com/)**（付费）— 两张照片生成 AI 双人短视频 · [详情与同类平替对比](https://aisoft365.com/tools/lobbyclip)
 ### 音频与音乐（11 款）
 
 - **[Mureka](https://www.mureka.cn/)**（以官网为准）— 昆仑万维推出的 AI 音乐创作平台 · [详情与同类平替对比](https://aisoft365.com/tools/mureka-ai)
@@ -124,7 +125,7 @@
 - **[Stable Audio](https://stableaudio.com/)**（以官网为准）— Stability AI 的音乐与声音生成工具 · [详情与同类平替对比](https://aisoft365.com/tools/stable-audio)
 - **[Suno](https://suno.com)**（免费增值）— AI 一键生成完整歌曲 · [详情与同类平替对比](https://aisoft365.com/tools/suno)
 
-### AI 写作（15 款）
+### AI 写作（16 款）
 
 - **[秘塔写作猫](https://xiezuocat.com)**（免费增值）— AI 写作与智能校对工具 · [详情与同类平替对比](https://aisoft365.com/tools/xiezuocat)
 - **[笔灵AI写作](https://ibiling.cn)**（免费增值）— 中文长文与论文写作助手 · [详情与同类平替对比](https://aisoft365.com/tools/ibiling)
@@ -142,6 +143,7 @@
 - **[GPTZero](https://gptzero.me/)**（以官网为准）— AI 生成文本检测与写作分析工具 · [详情与同类平替对比](https://aisoft365.com/tools/gptzero)
 - **[AISEO Content Detector](https://aiseo.ai/tools/ai-content-detector.html)**（以官网为准）— AISEO 提供的 AI 文本检测工具 · [详情与同类平替对比](https://aisoft365.com/tools/aiseo-ai-content-detector)
 
+- **[Sofia](https://www.sofia-post.com/en)**（免费增值）— AI 社媒文案生成与多平台发布助手 · [详情与同类平替对比](https://aisoft365.com/tools/sofia)
 ### 办公与效率（9 款）
 
 - **[豆包工作](https://www.doubao.com/work)**（免费增值）— 字节跳动办公 Agent，支持文档、表格、PPT、网页与飞书协作 · [详情与同类平替对比](https://aisoft365.com/tools/doubao-work)
