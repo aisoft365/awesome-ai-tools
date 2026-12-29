@@ -2,7 +2,7 @@
   "name": "aisoft365 Curated AI Tools Dataset",
   "homepage": "https://aisoft365.com/tools",
   "license": "CC BY 4.0",
-  "source": "https://aisoft365.com (exported 2026-12-26, human-curated & quality-verified listings)",
+  "source": "https://aisoft365.com (exported 2026-12-29, human-curated & quality-verified listings)",
   "pricingValues": [
     "free",
     "freemium",
@@ -1018,7 +1018,7 @@
       "tagline": "GitHub 官方 AI 编程助手",
       "chineseSupport": "英文为主",
       "taglineEn": "GitHub's official AI pair-programming assistant",
-      "aisoft365EnUrl": "https://en.aisoft365.com/tools/copilot"
+      "aisoft365EnUrl": "https://en.aisoft365.com/tools/github-copilot"
     },
     {
       "name": "OpenAI Codex",
@@ -1032,7 +1032,7 @@
       "tagline": "OpenAI 面向软件开发的编程智能体",
       "chineseSupport": "中文能力以官网为准",
       "taglineEn": "OpenAI coding agent for software development",
-      "aisoft365EnUrl": "https://en.aisoft365.com/tools/codex"
+      "aisoft365EnUrl": "https://aisoft365.com/tools/codex"
     },
     {
       "name": "Appicons AI",
@@ -1984,7 +1984,7 @@
       "tagline": "公开 AI 提示词与模型资源集合",
       "chineseSupport": "中文能力以官网为准",
       "taglineEn": "Collection of free public AI prompts and model resources",
-      "aisoft365EnUrl": "https://en.aisoft365.com/tools/publicprompts"
+      "aisoft365EnUrl": "https://aisoft365.com/tools/publicprompts"
     },
     {
       "name": "Elements of AI",
