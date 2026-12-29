@@ -108,7 +108,7 @@ The tools below are powered by underlying LLMs. Instead of trusting a single lea
 - **[HeyGen](https://www.heygen.com)** (`Freemium`) — AI avatar and digital human video generation platform · [Details & alternatives](https://en.aisoft365.com/tools/heygen)
 - **[Genmo](https://www.genmo.ai/)** (`See website`) — AI video generation and visual model platform · [Details & alternatives](https://aisoft365.com/tools/genmo)
 - **[OiiOii](https://www.oiioii.ai/home)** (`See website`) — AI agent designed for video content creators · [Details & alternatives](https://aisoft365.com/tools/oiioii)
-- **[LobbyClip](https://www.lobbyclip.com/)** (`Paid`) — Turn two photos into a short AI duo video · [Details & alternatives](https://aisoft365.com/tools/lobbyclip)
+- **[LobbyClip](https://www.lobbyclip.com/)** (`Paid`) — Turn two photos into a short AI duo video · [Details & alternatives](https://en.aisoft365.com/tools/lobbyclip)
 
 ### Audio & Music (11)
 
@@ -141,7 +141,7 @@ The tools below are powered by underlying LLMs. Instead of trusting a single lea
 - **[Writer AI Content Detector](https://writer.com/ai-content-detector)** (`See website`) — AI content detection tool provided by Writer · [Details & alternatives](https://aisoft365.com/tools/ai-content-detector)
 - **[GPTZero](https://gptzero.me/)** (`See website`) — AI-generated text detection and writing analysis tool · [Details & alternatives](https://aisoft365.com/tools/gptzero)
 - **[AISEO Content Detector](https://aiseo.ai/tools/ai-content-detector.html)** (`See website`) — AI text detection tool provided by AISEO · [Details & alternatives](https://aisoft365.com/tools/aiseo-ai-content-detector)
-- **[Sofia](https://www.sofia-post.com/en)** (`Freemium`) — AI social media caption drafting and multi-platform publishing assistant · [Details & alternatives](https://aisoft365.com/tools/sofia)
+- **[Sofia](https://www.sofia-post.com/en)** (`Freemium`) — AI social media caption drafting and multi-platform publishing assistant · [Details & alternatives](https://en.aisoft365.com/tools/sofia)
 
 ### Productivity & Office (9)
 
