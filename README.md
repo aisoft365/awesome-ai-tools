@@ -6,7 +6,7 @@ English | [简体中文](README.zh-CN.md)
 
 - **Live AI tools directory**: https://en.aisoft365.com/tools (Chinese main site: https://aisoft365.com/tools)
 - **LLM-readable site index**: https://aisoft365.com/llms.txt
-- **Open data files**: [`data/ai-tools.json`](data/ai-tools.json) and [`data/ai-tools.csv`](data/ai-tools.csv) (144 tools, bilingual descriptions)
+- **Open data files**: [`data/ai-tools.json`](data/ai-tools.json) and [`data/ai-tools.csv`](data/ai-tools.csv) (146 tools, bilingual descriptions)
 - **License**: CC BY 4.0 (attribution to aisoft365 required)
 
 ## Why This List?
@@ -93,7 +93,7 @@ The tools below are powered by underlying LLMs. Instead of trusting a single lea
 - **[Midjourney](https://www.midjourney.com)** (`Paid`) — Established high-quality AI image generation service · [Details & alternatives](https://en.aisoft365.com/tools/midjourney)
 - **[Illostration AI](https://www.illostration.com/)** (`See website`) — AI illustration generator · [Details & alternatives](https://aisoft365.com/tools/illostration)
 
-### AI Video (13)
+### AI Video (14)
 
 - **[Vidu](https://www.vidu.cn)** (`Freemium`) — Multimodal video generation model by ShengShu Technology · [Details & alternatives](https://en.aisoft365.com/tools/vidu)
 - **[可灵AI](https://klingai.kuaishou.com)** (`Freemium`) — Kuaishou's AI video generation platform · [Details & alternatives](https://aisoft365.com/tools/kling)
@@ -108,6 +108,7 @@ The tools below are powered by underlying LLMs. Instead of trusting a single lea
 - **[HeyGen](https://www.heygen.com)** (`Freemium`) — AI avatar and digital human video generation platform · [Details & alternatives](https://en.aisoft365.com/tools/heygen)
 - **[Genmo](https://www.genmo.ai/)** (`See website`) — AI video generation and visual model platform · [Details & alternatives](https://aisoft365.com/tools/genmo)
 - **[OiiOii](https://www.oiioii.ai/home)** (`See website`) — AI agent designed for video content creators · [Details & alternatives](https://aisoft365.com/tools/oiioii)
+- **[LobbyClip](https://www.lobbyclip.com/)** (`Paid`) — Turn two photos into a short AI duo video · [Details & alternatives](https://aisoft365.com/tools/lobbyclip)
 
 ### Audio & Music (11)
 
@@ -123,7 +124,7 @@ The tools below are powered by underlying LLMs. Instead of trusting a single lea
 - **[Stable Audio](https://stableaudio.com/)** (`See website`) — Stability AI music and sound effects generation tool · [Details & alternatives](https://en.aisoft365.com/tools/stable-audio)
 - **[Suno](https://suno.com)** (`Freemium`) — AI tool for generating complete songs in one click · [Details & alternatives](https://aisoft365.com/tools/suno)
 
-### AI Writing (15)
+### AI Writing (16)
 
 - **[秘塔写作猫](https://xiezuocat.com)** (`Freemium`) — AI writing and smart proofreading tool · [Details & alternatives](https://aisoft365.com/tools/xiezuocat)
 - **[笔灵AI写作](https://ibiling.cn)** (`Freemium`) — Chinese long-form and academic paper writing assistant · [Details & alternatives](https://aisoft365.com/tools/ibiling)
@@ -140,6 +141,7 @@ The tools below are powered by underlying LLMs. Instead of trusting a single lea
 - **[Writer AI Content Detector](https://writer.com/ai-content-detector)** (`See website`) — AI content detection tool provided by Writer · [Details & alternatives](https://aisoft365.com/tools/ai-content-detector)
 - **[GPTZero](https://gptzero.me/)** (`See website`) — AI-generated text detection and writing analysis tool · [Details & alternatives](https://aisoft365.com/tools/gptzero)
 - **[AISEO Content Detector](https://aiseo.ai/tools/ai-content-detector.html)** (`See website`) — AI text detection tool provided by AISEO · [Details & alternatives](https://aisoft365.com/tools/aiseo-ai-content-detector)
+- **[Sofia](https://www.sofia-post.com/en)** (`Freemium`) — AI social media caption drafting and multi-platform publishing assistant · [Details & alternatives](https://aisoft365.com/tools/sofia)
 
 ### Productivity & Office (9)
 
